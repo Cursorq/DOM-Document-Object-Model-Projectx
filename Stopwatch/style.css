@@ -1,0 +1,56 @@
+body{
+    background: url(https://www.pymnts.com/wp-content/uploads/2025/11/melting-time-david-s-evans.jpg?w=768);
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.stopwatch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:40vw;
+    height:40vh;
+    border-radius: 15px;
+    background-color: navajowhite;
+    overflow: hidden;
+    
+}
+.content{
+    font-size: 50px;
+    
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: none;
+    
+}
+#startstop{
+    height:30px;
+    width:60px;
+    color:rgb(220, 7, 7);
+    background-color: lightgrey;
+}
+#reset{
+    height:30px;
+    width:60px;
+    color:rgb(122, 21, 210);
+    background-color: lightgrey;
+}
+#startstop:hover{
+    color:rgb(220, 7, 7);
+    background-color: rgb(134, 25, 25);
+}
+#reset:hover{
+   
+    color:rgb(122, 21, 210);
+    background-color: rgb(23, 54, 210);
+}
+.time{
+    font-size: 50px;
+}

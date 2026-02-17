@@ -1,0 +1,51 @@
+body{
+    background: url(https://www.callcentrehelper.com/images/stories/2021/11/questions-383364862-760.jpg);
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.accordian{
+   background-color: white;
+   border-radius: 15px;
+   width:50vw;
+   
+}
+.content{
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.question{
+    padding:18px 0px;
+    font-size: 20px;
+    cursor: pointer;
+    position:relative;
+}
+.question::after{
+    content: '+'; 
+    position:absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ .answer{
+    font-size: 20px;
+    height: 0px;
+    overflow: hidden;
+    transition: .5s;
+}
+.content.active .answer{
+  height: 150px;
+}
+.content.active .question::after{
+    content:'-';
+   
+
+}
